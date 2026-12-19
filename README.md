@@ -1,22 +1,30 @@
-# Ballad of Insanity
+![Ballad of Insanity](screenshots/banner.png)
 
-Juste walks into a shop in Harmony of Dissonance. The merchant has a Black Panther Soul for 500 G. Buy it, head back to the Crossroads and switch to Soma. He can use it in Aria of Sorrow.
+# Three castles. One campaign.
 
-That’s one way a run of Ballad of Insanity can play out. This free Windows mod connects Aria of Sorrow, Circle of the Moon and Harmony of Dissonance in one campaign. Each hero keeps their own inventory. What you find in one castle can open a path in another.
+Play as Soma Cruz in *Aria of Sorrow*, Nathan Graves in *Circle of the Moon* and Juste Belmont in *Harmony of Dissonance*. Switch between them at the Crossroads. Each hero keeps his own inventory, but a discovery in one castle can open a path in another.
 
-![Juste can buy the Black Panther Soul for Soma in Harmony of Dissonance.](screenshots/harmony-shop.png)
+**This free Castlevania mod requires Windows x64 and your own copy of all three games.** Use the Steam version of Castlevania Advance Collection or three unmodified European revision 0 GBA backups. No ROMs are included.
 
 [Download Setup.exe](https://github.com/TBdev-Games/Ballad-of-Insanity/releases/download/v1.0.0/Setup.exe) · [Checksum and notes](https://github.com/TBdev-Games/Ballad-of-Insanity/releases/tag/v1.0.0) · [Report a problem](https://github.com/TBdev-Games/Ballad-of-Insanity/issues/new/choose)
+
+In a randomized run, Soma might find Juste's Sylph Feather. Or Juste might spot a Black Panther Soul for 500 G in his shop. Buy it, switch to Soma and put it to use in Aria.
+
+| Soma finds a relic for Juste | Juste can buy a soul for Soma |
+| --- | --- |
+| ![Soma collecting Juste's Sylph Feather in Aria of Sorrow](screenshots/sylph-feather.png) | ![Black Panther Soul for sale in Harmony of Dissonance](screenshots/harmony-shop.png) |
 
 ## Choose your run
 
 - **Normal** keeps the original pickups. Visit the three castles at your own pace. Use the Crossroads Sigil in Pause to save and return to the hub.
-- **Randomizer** lets you mix all three castles, pair two, shuffle each independently or leave one alone. Choose Random to let the seed decide the groups.
+- **Randomizer** lets you mix all three castles, pair two, shuffle each independently or leave one alone. Set Game Groups to Random to let the seed decide.
 - **Shuffle groups** let you decide what can trade places. Try mixing equipment with DSS cards or turning on just one merchant. The Journal helps you keep track of who got what.
 
 For a first randomized run, try Flexible. It checks for a route to all three true endings. Some optional pickups can still be out of reach. Choose None if you want to remove those checks and risk an unbeatable run.
 
-Share a seed to replay the same placements. Share a preset to keep your rules and roll a different adventure.
+Share a seed to replay the same placements with the same settings. Share a preset to keep your rules and roll a different adventure.
+
+Button prompts adapt to your controller. You can also choose PlayStation, Xbox, Nintendo or generic icons yourself. Cinematic settings apply across all three games.
 
 ![Choose a castle at the Crossroads.](screenshots/02-crossroads.png)
 
