@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/guides/
+!/guides/*.md
+!/screenshots/
+!/screenshots/*.png
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.yml
