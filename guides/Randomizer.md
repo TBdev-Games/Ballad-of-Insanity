@@ -1,6 +1,6 @@
 # Randomizer
 
-For a first run, choose an empty slot, open **Randomizer → Generate seed**, choose **Shuffle groups → Flexible**, then **Start with seed**. Confirm on the next screen. Use the Crossroads Sigil in Pause to save and return.
+For a first run, choose an empty slot, open **Randomizer → Generate seed**, choose **Shuffle groups → Flexible**, then **Start with seed**. Confirm on the next screen. Use the Crossroads Sigil in your inventory to save and return.
 
 ## Shuffle groups
 
@@ -57,4 +57,4 @@ Pickups and Merchants can stay open together. Select a heading to collapse it. B
 
 ## Sharing codes
 
-New seeds use BOI-6 with 128 random bits encoded as 22 case-sensitive Base64URL characters. Copy the full code including its checksum. A SET-5 code shares the settings alone. Importing an older BOI-1, BOI-2, BOI-3, BOI-4 or BOI-5 code keeps its original placements. Generate new seed upgrades the settings and rerolls. Older SET-1, SET-2, SET-3 and SET-4 presets still load. Cross-game on becomes 111 and off becomes 123. Earlier versions cannot read new codes.
+Campaign codes begin with BOI-1- and contain 128 random bits encoded as 22 case-sensitive Base64URL characters. Copy the full code including its checksum to reproduce the same run. SET-1- shares settings alone and generates a new roll.
