@@ -57,4 +57,6 @@ Pickups and Merchants can stay open together. Select a heading to collapse it. B
 
 ## Sharing codes
 
-Campaign codes begin with BOI-1- and contain 128 random bits encoded as 22 case-sensitive Base64URL characters. Copy the full code including its checksum to reproduce the same run. SET-1- shares settings alone and generates a new roll.
+Campaign codes begin with BOI-1- and contain 128 random bits encoded as 22 case-sensitive Base64URL characters. Copy the full code including its checksum. SET-1- shares settings alone and generates a new roll.
+
+Continue an existing campaign to keep its original placements. Starting a new campaign with an older BOI-1 code may give different placements under the corrected route checks. Use the same build when sharing a seed.

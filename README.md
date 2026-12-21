@@ -22,7 +22,7 @@ In a randomized run, Soma might find Juste's Sylph Feather. Or Juste might spot 
 
 For a first randomized run, try Flexible. It checks for a route to all three true endings. Some optional pickups can still be out of reach. Choose None if you want to remove those checks and risk an unbeatable run.
 
-Share a seed to replay the same placements with the same settings. Share a preset to keep your rules and roll a different adventure.
+Continue an existing campaign to keep its original placements. Starting a new campaign with an older BOI-1 code may give different placements under the corrected route checks. Use the same build when sharing a seed. Share a preset to keep your rules and roll a different adventure.
 
 Button prompts adapt to your controller. You can also choose PlayStation, Xbox, Nintendo or generic icons yourself. Cinematic settings apply across all three games.
 
@@ -37,7 +37,7 @@ You need Windows x64, the [Microsoft Visual C++ x64 runtime](https://aka.ms/vs/1
 3. Choose a separate writable destination and select **Install**. Setup builds the games locally. It normally downloads the compiler and, for Steam, the audio restoration patches. For offline installation, use **Offline setup** on a connected PC first.
 4. Open **Play Ballad.exe** and choose **Play**. Pick an empty campaign slot.
 
-Updating a test build? Close the game and launcher, back up the entire **Ballad Saves** folder and point Setup at the existing installation. Keep your older installer until you’ve checked your saves.
+**Updating an existing installation?** The version stays at v1.0.0, so the updater won’t offer this replacement automatically. Download **Setup.exe** again. Close the game and launcher, back up the entire **Ballad Saves** folder and point Setup at your existing installation. Keep your previous installer until you’ve checked your saves.
 
 Setup is unsigned. Windows may show an unknown publisher warning. Check the SHA-256 of your download against the published checksum before running it.
 
