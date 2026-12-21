@@ -16,7 +16,7 @@ In a randomized run, Soma might find Juste's Sylph Feather. Or Juste might spot 
 
 ## Choose your run
 
-- **Normal** keeps the original pickups. Visit the three castles at your own pace. Use the Crossroads Sigil in Pause to save and return to the hub.
+- **Normal** keeps the original pickups. Visit the three castles at your own pace. Use the Crossroads Sigil in your inventory to save and return to the hub.
 - **Randomizer** lets you mix all three castles, pair two, shuffle each independently or leave one alone. Set Game Groups to Random to let the seed decide.
 - **Shuffle groups** let you decide what can trade places. Try mixing equipment with DSS cards or turning on just one merchant. The Journal helps you keep track of who got what.
 
