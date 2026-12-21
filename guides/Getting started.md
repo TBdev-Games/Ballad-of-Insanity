@@ -24,7 +24,7 @@ Each slot holds one campaign. Continue resumes the last saved checkpoint. Choose
 
 See [Controls](Controls.md) and [Randomizer](Randomizer.md) for details. In Shuffle groups, categories with the same number mix together. Off keeps a category out of the shuffle. Copy the full seed code to share settings and placements. Use the same build to reproduce a seed. A pickup may belong to a hero in another game. Check the Journal for ownership.
 
-Use **Crossroads Sigil** in Pause to save and return. You can also use a save point or walk through the gate. If saving fails, keep playing and retry before quitting.
+Use **Crossroads Sigil** in your inventory to save and return. You can also use a save point or walk through the gate. If saving fails, keep playing and retry before quitting.
 
 Before updating, close Ballad and copy the entire **Ballad Saves** folder somewhere safe. Point Setup at your existing installation to keep using its saves. A different destination has its own saves. Avoid running two copies against the same folder.
 
@@ -46,7 +46,7 @@ Close the game before you install an update. Select your existing installation a
 
 ## Crossroads Sigil
 
-Close the shop or other menus. Open Pause and choose **Crossroads Sigil**, then **Use Sigil**. The game saves your purchases and progress at the Crossroads. The next time you enter that castle, you start at its gate. Juste returns to the same castle side. The other heroes keep their positions.
+Open the hero's menu with Start. Choose **Item Use** in Aria, **Item → Use** in Circle, or **Item** in Harmony. Select **Crossroads Sigil** at the top of the list, press A and confirm **Use Sigil**. The Sigil stays in your inventory. The game saves your purchases and progress at the Crossroads. The next time you enter that castle, you start at its gate. Juste returns to the same castle side. The other heroes keep their positions.
 
 All three heroes have unlimited uses. Leave boss rooms and finish scripted events before using it. **Discard progress** rolls the whole campaign back to the last save.
 
